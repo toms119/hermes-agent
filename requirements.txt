@@ -37,4 +37,4 @@ croniter
 # Optional: For messaging platform integrations (gateway)
 python-telegram-bot>=20.0
 discord.py>=2.0
-aiohttp>=3.9.0
+aiohttp>=3.14.3
